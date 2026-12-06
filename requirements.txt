@@ -1,0 +1,7 @@
+# CarbonLedger AI — install & run (Windows / VS Code / CPU only, no API keys, no internet at runtime)
+#   pip install -r requirements.txt
+#   streamlit run app.py
+streamlit
+pandas
+numpy
+plotly
